@@ -14,7 +14,7 @@ and many more.
 
 Here is the config skeleton. 
 
-```json
+```javascript
 /* JSON to define input file layout */
 {
 	"layout-id": "",
@@ -32,5 +32,52 @@ Here is the config skeleton.
 			"field-format": ""
 		}
 	]
+}
+```
+
+```javascript
+/* Input file layout for a customer information received in csv format. */
+{
+    "layout-id": "customer_info_layout",
+    "layout-description": "File holds customer information",
+    "layout-records-delimiter": "\n",
+    "layout-records-header-row-flag": true,
+    "layout-field-delimiter": ",",
+    "source-fields": [
+        {
+            "field-id": "customer_id",
+            "field-description": "Customer ID",
+            "field-order": "1",
+            "field-datatype": "Integer",
+            "field-size": "10"
+        },
+		{
+            "field-id": "customer_name",
+            "field-description": "Customer Complete Name",
+            "field-order": "2",
+            "field-datatype": "String",
+            "field-size": "50"
+        },
+		{
+            "field-id": "customer_email",
+            "field-description": "Customer Email Address",
+            "field-order": "3",
+            "field-datatype": "String",
+            "field-size": "50"
+        },
+		{
+            "field-id": "customer_dob",
+            "field-description": "Customer Date of Birth",
+            "field-order": "4",
+            "field-datatype": "Date",
+            "field-format": "DD/MM/YYYY"
+        },
+		{
+            "field-id": "customer_active",
+            "field-description": "Customer active flag",
+            "field-order": "5",
+            "field-datatype": "Boolean"
+        }
+    ]
 }
 ```
