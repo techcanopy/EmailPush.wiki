@@ -15,6 +15,7 @@ and many more.
 Here is the config skeleton. 
 
 ```json
+/* JSON to define input file layout */
 {
 	"layout-id": "",
 	"layout-description": "",
