@@ -1,4 +1,4 @@
-# EmailPush - Easy way to send automated email
+# EmailPush - Automate your Email Job
 
 EmailPush is a simple Java Utility which helps to generate emails to a set of people based on a template. 
 
